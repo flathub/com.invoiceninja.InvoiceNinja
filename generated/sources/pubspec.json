@@ -2773,16 +2773,16 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://pub.dev/api/archives/sqlite3-3.7.1.tar.gz",
-        "sha256": "144132790ec1947fad9f3ddceffd0af2ab80a1f0d1e81a4d094ee6707ec3df0b",
+        "url": "https://pub.dev/api/archives/sqlite3-3.9.3.tar.gz",
+        "sha256": "8efa54b108f59226dbbadde218c7949e87ebccbe29eb9fa69d3dede486cb1e7d",
         "strip-components": 0,
-        "dest": ".pub-cache/hosted/pub.dev/sqlite3-3.7.1"
+        "dest": ".pub-cache/hosted/pub.dev/sqlite3-3.9.3"
     },
     {
         "type": "inline",
-        "contents": "144132790ec1947fad9f3ddceffd0af2ab80a1f0d1e81a4d094ee6707ec3df0b",
+        "contents": "8efa54b108f59226dbbadde218c7949e87ebccbe29eb9fa69d3dede486cb1e7d",
         "dest": ".pub-cache/hosted-hashes/pub.dev",
-        "dest-filename": "sqlite3-3.7.1.sha256"
+        "dest-filename": "sqlite3-3.9.3.sha256"
     },
     {
         "type": "archive",
@@ -4031,8 +4031,8 @@
     },
     {
         "type": "archive",
-        "url": "https://github.com/utelle/SQLite3MultipleCiphers/releases/download/v2.6.1/sqlite3mc-2.6.1-sqlite-3.54.0-amalgamation.zip",
-        "sha256": "3f25af603566a23c821d8e581778b5ece2a541d2435776de57b8d845c176815a",
+        "url": "https://github.com/utelle/SQLite3MultipleCiphers/releases/download/v2.7.1/sqlite3mc-2.7.1-sqlite-3.54.1-amalgamation.zip",
+        "sha256": "d6bc59678e015c5ac6d3ec5d7b657c351230b36c8052b185e446c9d52ba01af0",
         "dest": "native/sqlite3mc",
         "strip-components": 0
     },
