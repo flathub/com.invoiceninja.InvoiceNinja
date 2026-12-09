@@ -2143,6 +2143,20 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
+        "url": "https://pub.dev/api/archives/pasteboard-0.6.2.tar.gz",
+        "sha256": "7b1c7ed83b4ff27acced26e96b87c16ac37fb6c57d7886eb3130faccb28b2cc2",
+        "strip-components": 0,
+        "dest": ".pub-cache/hosted/pub.dev/pasteboard-0.6.2"
+    },
+    {
+        "type": "inline",
+        "contents": "7b1c7ed83b4ff27acced26e96b87c16ac37fb6c57d7886eb3130faccb28b2cc2",
+        "dest": ".pub-cache/hosted-hashes/pub.dev",
+        "dest-filename": "pasteboard-0.6.2.sha256"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
         "url": "https://pub.dev/api/archives/path-1.9.1.tar.gz",
         "sha256": "75cca69d1490965be98c73ceaea117e8a04dd21217b37b292c9ddbec0d955bc5",
         "strip-components": 0,
