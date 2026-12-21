@@ -38,8 +38,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/invoiceninja/flutter.git
-        tag: v5.1.47
-        commit: 499e9c9d66501b0a48563a3efad243a2889a9599
+        tag: v5.1.48
+        commit: 83791b833b588fa24e3176a434a40694134c4257
       - type: git
         url: https://github.com/flutter/flutter.git
         tag: 3.50.2
