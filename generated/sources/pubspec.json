@@ -3458,16 +3458,16 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://pub.dev/api/archives/webview_flutter_windows-1.3.1.tar.gz",
-        "sha256": "8b5d4be64397caf72e55757be342fd11307096edaa96afd8da1eb628bd1c0fb2",
+        "url": "https://pub.dev/api/archives/webview_flutter_windows-1.3.3.tar.gz",
+        "sha256": "c99f6660737a1a3e7ccdfb9da905fe8bd1cea71d309742adfa4aaa63a108ca8e",
         "strip-components": 0,
-        "dest": ".pub-cache/hosted/pub.dev/webview_flutter_windows-1.3.1"
+        "dest": ".pub-cache/hosted/pub.dev/webview_flutter_windows-1.3.3"
     },
     {
         "type": "inline",
-        "contents": "8b5d4be64397caf72e55757be342fd11307096edaa96afd8da1eb628bd1c0fb2",
+        "contents": "c99f6660737a1a3e7ccdfb9da905fe8bd1cea71d309742adfa4aaa63a108ca8e",
         "dest": ".pub-cache/hosted-hashes/pub.dev",
-        "dest-filename": "webview_flutter_windows-1.3.1.sha256"
+        "dest-filename": "webview_flutter_windows-1.3.3.sha256"
     },
     {
         "type": "archive",
